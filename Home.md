@@ -1,3 +1,3 @@
 Welcome to the advanced-ldap-for-crucible wiki!
 
-[Unit Test Code Coverage](ut-coverage-report)
+[Unit Test Code Coverage](ut-coverage-report/)
