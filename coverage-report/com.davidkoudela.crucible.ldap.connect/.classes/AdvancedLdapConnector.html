@@ -1,0 +1,193 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html id="htmlId">
+<head>
+  <title>Coverage Report :: AdvancedLdapConnector</title>
+  <style type="text/css">
+    @import "../../.css/coverage.css";
+  </style>
+</head>
+
+<body>
+<div class="header"></div>
+
+<div class="content">
+<div class="breadCrumbs">
+    [ <a href="../../index.html">all classes</a> ]
+    [ <a href="../index.html">com.davidkoudela.crucible.ldap.connect</a> ]
+</div>
+
+<h1>Coverage Summary for Class: AdvancedLdapConnector (com.davidkoudela.crucible.ldap.connect)</h1>
+
+<table class="coverageStats">
+
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">AdvancedLdapConnector</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 61)
+  </span>
+</td>
+</tr>
+  <tr>
+    <td class="name">AdvancedLdapConnector$$EnhancerByMockitoWithCGLIB$$8023f28c</td>
+  </tr>
+<tr>
+  <td class="name"><strong>total</strong></td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    0%
+  </span>
+  <span class="absValue">
+    (0/ 61)
+  </span>
+</td>
+</tr>
+</table>
+
+<br/>
+<br/>
+
+
+<div class="sourceCode"><i>1</i>&nbsp;package com.davidkoudela.crucible.ldap.connect;
+<i>2</i>&nbsp;
+<i>3</i>&nbsp;import com.davidkoudela.crucible.config.AdvancedLdapPluginConfiguration;
+<i>4</i>&nbsp;import com.unboundid.asn1.ASN1OctetString;
+<i>5</i>&nbsp;import com.unboundid.ldap.sdk.*;
+<i>6</i>&nbsp;import com.unboundid.ldap.sdk.controls.SimplePagedResultsControl;
+<i>7</i>&nbsp;import com.unboundid.util.LDAPTestUtils;
+<i>8</i>&nbsp;
+<i>9</i>&nbsp;/**
+<i>10</i>&nbsp; * Description: {@link AdvancedLdapConnector} provides methods for retrieving LDAP data from the remove LDAP server.
+<i>11</i>&nbsp; * Copyright (C) 2015 David Koudela
+<i>12</i>&nbsp; *
+<i>13</i>&nbsp; * @author dkoudela
+<i>14</i>&nbsp; * @since 2015-03-20
+<i>15</i>&nbsp; */
+<b class="nc"><i>16</i>&nbsp;public class AdvancedLdapConnector {</b>
+<i>17</i>&nbsp;
+<i>18</i>&nbsp;    public void ldapPagedSearch(AdvancedLdapPluginConfiguration advancedLdapPluginConfiguration, SearchRequest searchRequest, AdvancedLdapSearchResultBuilder advancedLdapSearchResultBuilder) {
+<b class="nc"><i>19</i>&nbsp;        LDAPConnection connection = null;</b>
+<i>20</i>&nbsp;        try {
+<b class="nc"><i>21</i>&nbsp;            AdvancedLdapConnectionOptionsFactory advancedLdapConnectionOptionsFactory = new AdvancedLdapConnectionOptionsFactory(advancedLdapPluginConfiguration);</b>
+<b class="nc"><i>22</i>&nbsp;            connection = new LDAPConnection(</b>
+<b class="nc"><i>23</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getConnectionOptions(),</b>
+<b class="nc"><i>24</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getLDAPHost(),</b>
+<b class="nc"><i>25</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getLDAPPort(),</b>
+<b class="nc"><i>26</i>&nbsp;                    advancedLdapPluginConfiguration.getLDAPBindDN(),</b>
+<b class="nc"><i>27</i>&nbsp;                    advancedLdapPluginConfiguration.getLDAPBindPassword());</b>
+<i>28</i>&nbsp;
+<b class="nc"><i>29</i>&nbsp;            int numSearches = 0;</b>
+<b class="nc"><i>30</i>&nbsp;            int totalEntriesReturned = 0;</b>
+<b class="nc"><i>31</i>&nbsp;            ASN1OctetString resumeCookie = null;</b>
+<i>32</i>&nbsp;            while (true) {
+<b class="nc"><i>33</i>&nbsp;                searchRequest.setControls(new SimplePagedResultsControl(advancedLdapPluginConfiguration.getLDAPPageSize(), resumeCookie));</b>
+<b class="nc"><i>34</i>&nbsp;                SearchResult searchResult = connection.search(searchRequest);</b>
+<b class="nc"><i>35</i>&nbsp;                numSearches++;</b>
+<b class="nc"><i>36</i>&nbsp;                totalEntriesReturned += searchResult.getEntryCount();</b>
+<b class="nc"><i>37</i>&nbsp;                for (SearchResultEntry entry : searchResult.getSearchEntries()) {</b>
+<b class="nc"><i>38</i>&nbsp;                    System.out.println(&quot;AdvancedLdapConnector Entry Dn: &quot; + entry.getDN().toString());</b>
+<b class="nc"><i>39</i>&nbsp;                    advancedLdapSearchResultBuilder.handlePagedSearchResult(entry);</b>
+<b class="nc"><i>40</i>&nbsp;                }</b>
+<i>41</i>&nbsp;
+<b class="nc"><i>42</i>&nbsp;                LDAPTestUtils.assertHasControl(searchResult, SimplePagedResultsControl.PAGED_RESULTS_OID);</b>
+<b class="nc"><i>43</i>&nbsp;                SimplePagedResultsControl responseControl = SimplePagedResultsControl.get(searchResult);</b>
+<b class="nc"><i>44</i>&nbsp;                if (responseControl.moreResultsToReturn()) {</b>
+<i>45</i>&nbsp;                    // The resume cookie can be included in the simple paged results
+<i>46</i>&nbsp;                    // control included in the next search to get the next page of results.
+<b class="nc"><i>47</i>&nbsp;                    resumeCookie = responseControl.getCookie();</b>
+<i>48</i>&nbsp;                } else {
+<i>49</i>&nbsp;                    break;
+<i>50</i>&nbsp;                }
+<b class="nc"><i>51</i>&nbsp;            }</b>
+<b class="nc"><i>52</i>&nbsp;        } catch (AssertionError e) {</b>
+<b class="nc"><i>53</i>&nbsp;            System.out.println(&quot;**************************** AdvancedLdapConnector AssertionError ****************************&quot; + e);</b>
+<b class="nc"><i>54</i>&nbsp;        } catch (Exception e) {</b>
+<b class="nc"><i>55</i>&nbsp;            System.out.println(&quot;**************************** AdvancedLdapConnector EXCEPTION ****************************&quot; + e);</b>
+<i>56</i>&nbsp;        }
+<i>57</i>&nbsp;        finally {
+<b class="nc"><i>58</i>&nbsp;            try {</b>
+<b class="nc"><i>59</i>&nbsp;                System.out.println(&quot;**************************** AdvancedLdapConnector On Finalize ****************************&quot;);</b>
+<b class="nc"><i>60</i>&nbsp;                connection.close();</b>
+<b class="nc"><i>61</i>&nbsp;            } catch (Exception e)</b>
+<i>62</i>&nbsp;            {
+<b class="nc"><i>63</i>&nbsp;                System.out.println(&quot;**************************** AdvancedLdapConnector EXCEPTION on conn closed ****************************&quot; + e);</b>
+<b class="nc"><i>64</i>&nbsp;            }</b>
+<b class="nc"><i>65</i>&nbsp;        }</b>
+<b class="nc"><i>66</i>&nbsp;    }</b>
+<i>67</i>&nbsp;
+<i>68</i>&nbsp;    public boolean bindDn(AdvancedLdapPluginConfiguration advancedLdapPluginConfiguration, String dn, String password) {
+<b class="nc"><i>69</i>&nbsp;        LDAPConnection connection = null;</b>
+<b class="nc"><i>70</i>&nbsp;        boolean result = false;</b>
+<i>71</i>&nbsp;        try {
+<b class="nc"><i>72</i>&nbsp;            AdvancedLdapConnectionOptionsFactory advancedLdapConnectionOptionsFactory = new AdvancedLdapConnectionOptionsFactory(advancedLdapPluginConfiguration);</b>
+<b class="nc"><i>73</i>&nbsp;            connection = new LDAPConnection(</b>
+<b class="nc"><i>74</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getConnectionOptions(),</b>
+<b class="nc"><i>75</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getLDAPHost(),</b>
+<b class="nc"><i>76</i>&nbsp;                    advancedLdapConnectionOptionsFactory.getLDAPPort(),</b>
+<b class="nc"><i>77</i>&nbsp;                    advancedLdapPluginConfiguration.getLDAPBindDN(),</b>
+<b class="nc"><i>78</i>&nbsp;                    advancedLdapPluginConfiguration.getLDAPBindPassword());</b>
+<i>79</i>&nbsp;
+<b class="nc"><i>80</i>&nbsp;            BindResult bindResult = connection.bind(dn, password);</b>
+<b class="nc"><i>81</i>&nbsp;            if (com.unboundid.ldap.sdk.ResultCode.SUCCESS_INT_VALUE == bindResult.getResultCode().intValue())</b>
+<b class="nc"><i>82</i>&nbsp;                result = true;</b>
+<b class="nc"><i>83</i>&nbsp;        } catch (AssertionError e) {</b>
+<b class="nc"><i>84</i>&nbsp;            System.out.println(&quot;**************************** AdvancedLdapConnector AssertionError ****************************&quot; + e);</b>
+<b class="nc"><i>85</i>&nbsp;        } catch (Exception e) {</b>
+<b class="nc"><i>86</i>&nbsp;            System.out.println(&quot;**************************** AdvancedLdapConnector EXCEPTION ****************************&quot; + e);</b>
+<i>87</i>&nbsp;        }
+<i>88</i>&nbsp;        finally {
+<b class="nc"><i>89</i>&nbsp;            try {</b>
+<b class="nc"><i>90</i>&nbsp;                System.out.println(&quot;**************************** AdvancedLdapConnector On Finalize ****************************&quot;);</b>
+<b class="nc"><i>91</i>&nbsp;                connection.close();</b>
+<b class="nc"><i>92</i>&nbsp;            } catch (Exception e)</b>
+<i>93</i>&nbsp;            {
+<b class="nc"><i>94</i>&nbsp;                System.out.println(&quot;**************************** AdvancedLdapConnector EXCEPTION on conn closed ****************************&quot; + e);</b>
+<b class="nc"><i>95</i>&nbsp;            }</b>
+<b class="nc"><i>96</i>&nbsp;        }</b>
+<i>97</i>&nbsp;
+<b class="nc"><i>98</i>&nbsp;        return result;</b>
+<i>99</i>&nbsp;    }
+<i>100</i>&nbsp;}
+</div>
+</div>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2015-06-17 15:42</div>
+</div>
+</body>
+</html>

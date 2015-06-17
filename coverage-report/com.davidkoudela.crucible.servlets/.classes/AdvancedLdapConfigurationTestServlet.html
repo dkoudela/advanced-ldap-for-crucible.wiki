@@ -1,0 +1,152 @@
+
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+  "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html id="htmlId">
+<head>
+  <title>Coverage Report :: AdvancedLdapConfigurationTestServlet</title>
+  <style type="text/css">
+    @import "../../.css/coverage.css";
+  </style>
+</head>
+
+<body>
+<div class="header"></div>
+
+<div class="content">
+<div class="breadCrumbs">
+    [ <a href="../../index.html">all classes</a> ]
+    [ <a href="../index.html">com.davidkoudela.crucible.servlets</a> ]
+</div>
+
+<h1>Coverage Summary for Class: AdvancedLdapConfigurationTestServlet (com.davidkoudela.crucible.servlets)</h1>
+
+<table class="coverageStats">
+<tr>
+  <th class="name">Class</th>
+<th class="coverageStat 
+">
+  Class, %
+</th>
+<th class="coverageStat 
+">
+  Method, %
+</th>
+<th class="coverageStat 
+">
+  Line, %
+</th>
+</tr>
+<tr>
+  <td class="name">AdvancedLdapConfigurationTestServlet</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (1/ 1)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (3/ 3)
+  </span>
+</td>
+<td class="coverageStat">
+  <span class="percent">
+    100%
+  </span>
+  <span class="absValue">
+    (27/ 27)
+  </span>
+</td>
+</tr>
+
+</table>
+
+<br/>
+<br/>
+
+
+<div class="sourceCode"><i>1</i>&nbsp;package com.davidkoudela.crucible.servlets;
+<i>2</i>&nbsp;
+<i>3</i>&nbsp;import com.atlassian.fisheye.plugin.web.helpers.VelocityHelper;
+<i>4</i>&nbsp;import com.davidkoudela.crucible.admin.AdvancedLdapUserManager;
+<i>5</i>&nbsp;import org.apache.commons.lang.StringUtils;
+<i>6</i>&nbsp;
+<i>7</i>&nbsp;import javax.servlet.ServletException;
+<i>8</i>&nbsp;import javax.servlet.http.HttpServlet;
+<i>9</i>&nbsp;import javax.servlet.http.HttpServletRequest;
+<i>10</i>&nbsp;import javax.servlet.http.HttpServletResponse;
+<i>11</i>&nbsp;import java.io.IOException;
+<i>12</i>&nbsp;import java.util.HashMap;
+<i>13</i>&nbsp;import java.util.Map;
+<i>14</i>&nbsp;
+<i>15</i>&nbsp;/**
+<i>16</i>&nbsp; * Description: Configuration servlet class reacting on HTTP GET and POST requests related to
+<i>17</i>&nbsp; *              configuration testing.
+<i>18</i>&nbsp; * Copyright (C) 2015 David Koudela
+<i>19</i>&nbsp; *
+<i>20</i>&nbsp; * @author dkoudela
+<i>21</i>&nbsp; * @since 2015-05-05
+<i>22</i>&nbsp; */
+<i>23</i>&nbsp;public class AdvancedLdapConfigurationTestServlet extends HttpServlet {
+<i>24</i>&nbsp;    private final VelocityHelper velocityHelper;
+<i>25</i>&nbsp;    private AdvancedLdapUserManager advancedLdapUserManager;
+<i>26</i>&nbsp;
+<i>27</i>&nbsp;    @org.springframework.beans.factory.annotation.Autowired
+<i>28</i>&nbsp;    public AdvancedLdapConfigurationTestServlet(VelocityHelper velocityHelper,
+<b class="fc"><i>29</i>&nbsp;                                                AdvancedLdapUserManager advancedLdapUserManager) {</b>
+<b class="fc"><i>30</i>&nbsp;        this.velocityHelper = velocityHelper;</b>
+<b class="fc"><i>31</i>&nbsp;        this.advancedLdapUserManager = advancedLdapUserManager;</b>
+<b class="fc"><i>32</i>&nbsp;    }</b>
+<i>33</i>&nbsp;
+<i>34</i>&nbsp;    @Override
+<i>35</i>&nbsp;    protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+<b class="fc"><i>36</i>&nbsp;        Map&lt;String,Object&gt; params = new HashMap&lt;String,Object&gt;();</b>
+<b class="fc"><i>37</i>&nbsp;        req.setAttribute(&quot;decorator&quot;, &quot;atl.admin&quot;);</b>
+<b class="fc"><i>38</i>&nbsp;        resp.setContentType(&quot;text/html&quot;);</b>
+<b class="fc"><i>39</i>&nbsp;        if (advancedLdapUserManager.hasSysAdminPrivileges(req)) {</b>
+<b class="fc"><i>40</i>&nbsp;            velocityHelper.renderVelocityTemplate(&quot;templates/authTest.vm&quot;, params, resp.getWriter());</b>
+<i>41</i>&nbsp;        } else {
+<b class="fc"><i>42</i>&nbsp;            resp.sendRedirect(req.getContextPath() + &quot;/admin/login-default.do&quot;);</b>
+<i>43</i>&nbsp;        }
+<b class="fc"><i>44</i>&nbsp;    }</b>
+<i>45</i>&nbsp;
+<i>46</i>&nbsp;    @Override
+<i>47</i>&nbsp;    protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+<b class="fc"><i>48</i>&nbsp;        Map&lt;String,Object&gt; params = new HashMap&lt;String,Object&gt;();</b>
+<b class="fc"><i>49</i>&nbsp;        req.setAttribute(&quot;decorator&quot;, &quot;atl.admin&quot;);</b>
+<b class="fc"><i>50</i>&nbsp;        resp.setContentType(&quot;text/html&quot;);</b>
+<b class="fc"><i>51</i>&nbsp;        if (advancedLdapUserManager.hasSysAdminPrivileges(req)) {</b>
+<b class="fc"><i>52</i>&nbsp;            if (req.getPathInfo().contains(&quot;/advancedLdapConfigurationTestServletTestResults.do&quot;)) {</b>
+<b class="fc"><i>53</i>&nbsp;                String testResult = &quot;username/password succeeded&quot;;</b>
+<i>54</i>&nbsp;
+<b class="fc"><i>55</i>&nbsp;                boolean validCredentials = this.advancedLdapUserManager.verifyUserCredentials(StringUtils.defaultIfEmpty(req.getParameter(&quot;username&quot;), &quot;&quot;),</b>
+<b class="fc"><i>56</i>&nbsp;                        StringUtils.defaultIfEmpty(req.getParameter(&quot;password&quot;), &quot;&quot;));</b>
+<b class="fc"><i>57</i>&nbsp;                if (!validCredentials)</b>
+<b class="fc"><i>58</i>&nbsp;                    testResult = &quot;username/password failed&quot;;</b>
+<i>59</i>&nbsp;
+<b class="fc"><i>60</i>&nbsp;                params.put(&quot;testResult&quot;, testResult);</b>
+<b class="fc"><i>61</i>&nbsp;                velocityHelper.renderVelocityTemplate(&quot;templates/authResult.vm&quot;, params, resp.getWriter());</b>
+<b class="fc"><i>62</i>&nbsp;            } else {</b>
+<b class="fc"><i>63</i>&nbsp;                velocityHelper.renderVelocityTemplate(&quot;templates/authTest.vm&quot;, params, resp.getWriter());</b>
+<i>64</i>&nbsp;            }
+<i>65</i>&nbsp;        } else {
+<b class="fc"><i>66</i>&nbsp;            resp.sendRedirect(req.getContextPath() + &quot;/admin/login-default.do&quot;);</b>
+<i>67</i>&nbsp;        }
+<b class="fc"><i>68</i>&nbsp;    }</b>
+<i>69</i>&nbsp;}
+</div>
+</div>
+
+<div class="footer">
+    
+    <div style="float:right;">generated on 2015-06-17 15:42</div>
+</div>
+</body>
+</html>
