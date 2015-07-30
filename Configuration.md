@@ -47,5 +47,11 @@ Now, you can click on _Re-Sync_ on the Configuration page to manually trigger th
 
 ## Permission assignment
 If the synchronization succeeded, you should see the LDAP groups on the Group page. The LDAP groups are displayed as `built-in type`. This is expected result.
+The groups should contain the related LDAP users.
 
 [[images/Groups01.png]]
+
+At this point, you should modify or create a permission schema with expected permissions and add there the appropriate groups.
+
+[[images/Permissions01.png]]
+
