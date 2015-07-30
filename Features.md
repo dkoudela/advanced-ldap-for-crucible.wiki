@@ -6,9 +6,9 @@
 
 ## Restrictions and Limitations
 ### General restrictions
+* Does not synchronize users which are not part of the synchronized groups.
 * Synchronized LDAP groups are displayed as a `built-in type`
 * LDAP group names must be normalized to be excepted by Crucible (Group name can only contain alphanumeric, underscore, at ('@'), dot, dash or backslash)
-* Does not synchronize users which are not part of the synchronized groups.
 
 ### At the current plugin revision
 * Users are only added to the groups; no user is removed from the group
