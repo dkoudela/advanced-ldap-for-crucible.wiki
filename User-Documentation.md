@@ -32,3 +32,12 @@ SQL commands for MySQL database:
 * From your Crucible Admin menu click on _Find New Add-ons_
 * Search for _Advanced Ldap For Crucible_
 * Click on _Install_
+
+# Configuration
+
+# Troubleshooting
+**1. Cannot save the plugin configuration**
+
+This happens when the plugin's database is not created or the Crucible user cannot access it.
+
+Please uninstall the plugin and create the database.
