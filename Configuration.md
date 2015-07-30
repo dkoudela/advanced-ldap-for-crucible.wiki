@@ -34,4 +34,4 @@ Example:
 
 [[images/ConfigurationEdit02.png]]
 
-Click on Apply to save the configuration
+Click on _Apply_ to save the configuration
