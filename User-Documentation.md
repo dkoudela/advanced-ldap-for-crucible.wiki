@@ -11,10 +11,12 @@ The name of the database instance is _crucibleadldb_
 
 ###POSTGRESQL
 SQL commands for POSTGRESQL database:
+
     CREATE DATABASE crucibleadldb ENCODING 'UTF-8' OWNER <USERNAME>;
     GRANT ALL ON DATABASE crucibleadldb TO <USERNAME>;
 ###MySQL
 SQL commands for MySQL database:
+
     CREATE DATABASE crucibleadldb CHARACTER SET utf8 COLLATE utf8_bin;
     GRANT ALL PRIVILEGES ON crucibleadldb.* TO '<USERNAME>'@'localhost' IDENTIFIED BY '<PASSWORD>';
     FLUSH PRIVILEGES;
