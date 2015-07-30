@@ -4,7 +4,8 @@ From admin menu left bar, click on _Configuration_ :
 
 You will see an empty configuration page.
 Insert appropriate values:
-
+| Attribute       | Description                                             |
+| --------------- |:-------------------------------------------------------:|
 | URL             | The URL of the LDAP server, e.g. ldap://localhost:389.  |
 | Base DN         | The base search space for users, e.g. dc=example,dc=com |
 | User Filter     | The LDAP search for locating users, e.g. uid=${USERNAME}. The ${USERNAME} variable is expanded to the username of the individual being authenticated. You can use a more complicated LDAP filter to allow only a subset of users, such as: (&(uid=${USERNAME})(memberOf=fisheye)). |
