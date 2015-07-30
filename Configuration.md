@@ -37,4 +37,4 @@ Example:
 Click on _Apply_ to save the configuration
 
 Verify that the configuration has been saved by clicking again on _Configuration_ from admin menu left bar.
-If it is not saved, consult TBD. page.
+If it is not saved, consult [Troubleshooting](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/Troubleshooting) page.
