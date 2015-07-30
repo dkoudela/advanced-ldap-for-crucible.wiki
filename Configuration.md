@@ -46,3 +46,6 @@ If the plugin configuration is correct, the user authentication (LDAP bind) shou
 Now, you can click on _Re-Sync_ on the Configuration page to manually trigger the groups and their users synchronization.
 
 ## Permission assignment
+If the synchronization succeeded, you should see the LDAP groups on the Group page. The LDAP groups are displayed as `built-in type`. This is expected result.
+
+[[images/Groups01.png]]
