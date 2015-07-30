@@ -38,3 +38,7 @@ Click on _Apply_ to save the configuration
 
 Verify that the configuration has been saved by clicking again on _Configuration_ from admin menu left bar.
 If it is not saved, consult [Troubleshooting](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/Troubleshooting) page.
+
+Verify the plugin configuration by clicking on _Auth Test_ from admin menu left bar. 
+Insert username and password of existing LDAP user and click on _Test_.
+If the plugin configuration is correct, the user authentication (LDAP bind) should succeed.
