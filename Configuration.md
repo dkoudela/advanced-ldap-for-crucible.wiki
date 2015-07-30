@@ -25,8 +25,8 @@ Ldap Page Size | The number of LDAP etnries in one LDAP paged response to avoid 
 Initial bind DN and password | Specify a user/password Crucible can use to do its initial bind.
 User group names attribute | TBD.
 Group Filter | TBD.
-GID attribute | TBD.
-Group display name attribute | TBD.
+GID attribute | The name of the group attribute in objects matching the group filter.
+Group display name attribute | The name of an attribute giving the group's preferred name for displaying
 Group user names attribute | TBD.
 
 
