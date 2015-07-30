@@ -1,4 +1,3 @@
-# Troubleshooting
 **1. Cannot save the plugin configuration**
 
 This happens when the plugin's database is not created or the Crucible user cannot access it.
