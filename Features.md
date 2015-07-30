@@ -2,6 +2,7 @@
 * Can synchronize LDAP groups according to predefined group filter.
 * Can assign LDAP users to the synchronized groups.
 * Can synchronize LDAP users of the filtered groups.
+* All LDAP requests are paged LDAP requests based on Simple Paged Results (RFC 2696 - IETF).
 
 ## Restrictions and Limitations
 ### General restrictions
