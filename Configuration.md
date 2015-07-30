@@ -1,3 +1,9 @@
+## Crucible LDAP Authentication
+Crucible LDAP authentication is used for user authentication and it is required right now to be configured.
+
+Follow the setup according to the guideline [LDAP Authentication](https://confluence.atlassian.com/display/FISHEYE038/LDAP+Authentication) .
+
+## Advanced Ldap Plugin
 From admin menu left bar, click on _Configuration_ :
 
 [[images/ConfigurationLink.png]]
