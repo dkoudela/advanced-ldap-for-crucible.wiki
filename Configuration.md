@@ -42,3 +42,7 @@ If it is not saved, consult [Troubleshooting](https://github.com/dkoudela/advanc
 Verify the plugin configuration by clicking on _Auth Test_ from admin menu left bar. 
 Insert username and password of existing LDAP user and click on _Test_.
 If the plugin configuration is correct, the user authentication (LDAP bind) should succeed.
+
+Now, you can click on _Re-Sync_ on the Configuration page to manually trigger the groups and their users synchronization.
+
+## Permission assignment
