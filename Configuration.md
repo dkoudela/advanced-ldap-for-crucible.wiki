@@ -33,3 +33,5 @@ Group user names attribute | The name of an attribute giving the group's user me
 Example:
 
 [[images/ConfigurationEdit02.png]]
+
+Click on Apply to save the configuration
