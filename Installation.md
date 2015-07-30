@@ -1,4 +1,3 @@
-# Installation
 ## Database creation
 Advanced Ldap For Crucible plugin needs its own database for persistent data.
 
