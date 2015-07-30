@@ -23,7 +23,7 @@ Server Timeout | LDAP connection and response timeout in ms.
 Synchronise Period | LDAP synchronization period in seconds. E.g. value 3600 means synchronization of groups and theirs users once an hour.
 Ldap Page Size | The number of LDAP etnries in one LDAP paged response to avoid  overloading the LDAP server.
 Initial bind DN and password | Specify a user/password Crucible can use to do its initial bind.
-User group names attribute | TBD.
+User group names attribute | The name of an attribute giving the user's group membership. As a user can be part of multiple groups, this is multivalued attribute.
 Group Filter | The LDAP search for locating groups, e.g. (&(objectCategory=group)(sAMAccountName=Developers*)). The filter must match exactly the groups which are expected to be synchronized. It is not recommended to synchronize all LDAP groups as it can be a large list.
 GID attribute | The name of the group attribute in objects matching the group filter.
 Group display name attribute | The name of an attribute giving the group's preferred name for displaying
