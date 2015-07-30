@@ -8,4 +8,4 @@ Insert appropriate values:
 
 Example:
 
-[[images/ConfigurationEdit01.png]]
+[[images/ConfigurationEdit02.png]]
