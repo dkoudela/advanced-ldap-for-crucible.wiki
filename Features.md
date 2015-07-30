@@ -1,6 +1,13 @@
 ## Provided features
-* 
+* Can synchronize LDAP groups according to predefined group filter.
+* Can assign LDAP users to the synchronized groups.
+* Can synchronize LDAP users of the filtered groups.
 
-## Restrictions
+## Restrictions and Limitations
+### General restrictions
 * Synchronized LDAP groups are displayed as a `built-in type`
 * LDAP group names must be normalized to be excepted by Crucible (Group name can only contain alphanumeric, underscore, at ('@'), dot, dash or backslash)
+* Does not synchronize users which are not part of the synchronized groups.
+### At the current plugin revision
+* Users are only added to the groups; no user is removed from the group
+* The plugin have to be used together with the Crucible built-in LDAP Authentication feature (used for user authentication)
