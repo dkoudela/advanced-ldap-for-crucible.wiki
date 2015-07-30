@@ -18,11 +18,11 @@ Base DN         | The base search space for users, e.g. dc=example,dc=com
 User Filter     | The LDAP search for locating users, e.g. uid=${USERNAME}. The ${USERNAME} variable is expanded to the username of the individual being authenticated. You can use a more complicated LDAP filter to allow only a subset of users, such as: (&(uid=${USERNAME})(memberOf=fisheye)).
 UID attribute   | The name of the username attribute in objects matching the user filter.
 Email attribute | The name of an attribute giving the user's email address.
-User display name attribute | TBD.
-Server Timeout | TBD.
-Synchronise Period | TBD.
-Ldap Page Size | TBD.
-Initial bind DN and password | Specify a user/password FishEye can use to do its initial bind.
+User display name attribute | The name of an attribute giving the user's preferred name for displaying
+Server Timeout | LDAP connection and response timeout in ms.
+Synchronise Period | LDAP synchronization period in seconds. E.g. value 3600 means synchronization of groups and theirs users once an hour.
+Ldap Page Size | The number of LDAP etnries in one LDAP paged response to avoid  overloading the LDAP server.
+Initial bind DN and password | Specify a user/password Crucible can use to do its initial bind.
 User group names attribute | TBD.
 Group Filter | TBD.
 GID attribute | TBD.
