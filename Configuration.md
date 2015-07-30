@@ -13,18 +13,18 @@ Insert appropriate values:
 
 Attribute       | Description
 --------------- | -------------------------------------------------------
-URL             | The URL of the LDAP server, e.g. ldap://localhost:389. If no URL is provided, the plugin is inactive.
-Base DN         | The base search space for users, e.g. dc=example,dc=com
-User Filter     | The LDAP search for locating users, e.g. uid=${USERNAME}. The ${USERNAME} variable is expanded to the username of the individual being authenticated. You can use a more complicated LDAP filter to allow only a subset of users, such as: (&(uid=${USERNAME})(memberOf=fisheye)).
+URL             | The URL of the LDAP server, e.g. `ldap://localhost:389`. If no URL is provided, the plugin is inactive.
+Base DN         | The base search space for users, e.g. `dc=example,dc=com`
+User Filter     | The LDAP search for locating users, e.g. `uid=${USERNAME}`. The `${USERNAME}` variable is expanded to the username of the individual being authenticated. You can use a more complicated LDAP filter to allow only a subset of users, such as: `(&(uid=${USERNAME})(memberOf=fisheye))`.
 UID attribute   | The name of the username attribute in objects matching the user filter.
 Email attribute | The name of an attribute giving the user's email address.
 User display name attribute | The name of an attribute giving the user's preferred name for displaying
 Server Timeout | LDAP connection and response timeout in ms.
-Synchronise Period | LDAP synchronization period in seconds. E.g. value 3600 means synchronization of groups and theirs users once an hour.
+Synchronise Period | LDAP synchronization period in seconds. E.g. value `3600` means synchronization of groups and theirs users once an hour.
 Ldap Page Size | The number of LDAP etnries in one LDAP paged response to avoid  overloading the LDAP server.
 Initial bind DN and password | Specify a user/password Crucible can use to do its initial bind.
 User group names attribute | The name of an attribute giving the user's group membership. As a user can be part of multiple groups, this is multivalued attribute.
-Group Filter | The LDAP search for locating groups, e.g. (&(objectCategory=group)(sAMAccountName=Developers*)). The filter must match exactly the groups which are expected to be synchronized. It is not recommended to synchronize all LDAP groups as this can be a large list.
+Group Filter | The LDAP search for locating groups, e.g. `(&(objectCategory=group)(sAMAccountName=Developers*))`. The filter must match exactly the groups which are expected to be synchronized. It is not recommended to synchronize all LDAP groups as this can be a large list.
 GID attribute | The name of the group attribute in objects matching the group filter.
 Group display name attribute | The name of an attribute giving the group's preferred name for displaying
 Group user names attribute | The name of an attribute giving the group's user member. As a group can have multiple user members, this is multivalued attribute.
