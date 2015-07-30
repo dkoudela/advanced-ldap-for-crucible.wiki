@@ -1,5 +1,3 @@
-# Configuration
-
 # Troubleshooting
 **1. Cannot save the plugin configuration**
 
