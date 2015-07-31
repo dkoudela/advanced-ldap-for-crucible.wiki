@@ -12,4 +12,4 @@
 
 ### At the current plugin revision
 * Users are only added to the groups; no user is removed from the group
-* The plugin have to be used together with the Crucible built-in LDAP Authentication feature (used for user authentication)
+* The plugin has to be used together with the Crucible built-in LDAP Authentication feature (used for user authentication)
