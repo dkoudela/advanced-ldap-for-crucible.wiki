@@ -1,3 +1,10 @@
+## Overview
+Advanced Ldap for Crucible plugin provides missing functionality in Crucible, like: 
+* LDAP group synchronization
+* LDAP Paged search results
+
+Such functionality is required in corporate environments to reduce manual administration workload when Crucible users are changing.
+
 ## Provided features
 * Can synchronize LDAP groups according to predefined group filter.
 * Can assign LDAP users to the synchronized groups.
