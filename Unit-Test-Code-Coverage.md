@@ -1,1 +1,1 @@
-* [Unit Test Code Coverage v1.0](http://www.davidkoudela.cz/github/advanced-ldap-for-crucible/ut-coverage-report/v1.0/)
+* [Release 1.0](http://www.davidkoudela.cz/github/advanced-ldap-for-crucible/ut-coverage-report/v1.0/)
