@@ -24,7 +24,7 @@ SQL commands for POSTGRESQL database:
 SQL commands for MySQL database:
 
     CREATE DATABASE crucibleadldb CHARACTER SET utf8 COLLATE utf8_bin;
-    GRANT ALL PRIVILEGES ON crucibleadldb.* TO '<USERNAME>'@'localhost' IDENTIFIED BY '<PASSWORD>';
+    GRANT ALL PRIVILEGES ON crucibleadldb.* TO '<USERNAME>'@'localhost';
     FLUSH PRIVILEGES;
 
 ## Plugin Installation
