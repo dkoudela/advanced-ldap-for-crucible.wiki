@@ -12,8 +12,8 @@ POSTGRESQL and MySQL database instances are created automatically, if the Crucib
 Oracle database instance has to be created by a Database administrator in the same way as the Crucible database instance.
 
 The name of the database instance is:
-Global Database Name: _crucibleadldb_
-SID: _crucibleadld_
+* Global Database Name: _crucibleadldb_
+* SID: _crucibleadld_
 
 Guideline for [Oracle](https://confluence.atlassian.com/display/CRUCIBLE/Migrating+to+Oracle).
 
