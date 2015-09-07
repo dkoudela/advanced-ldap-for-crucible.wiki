@@ -6,7 +6,7 @@ Advanced Ldap For Crucible plugin needs its own database for persistent data.
 It can be created in the same way as the Crucible database.
 The name of the database instance is _crucibleadldb_
 
-POSTGRESQL and MySQL database instances are created automatically, if the Crucible DB user has permissions for database creation.
+POSTGRESQL and MySQL database instances are created automatically, if the Crucible DB user has permissions for the database creation.
 
 ####Oracle
 Oracle database instance has to be created by a Database administrator in the same way as the Crucible database instance.
