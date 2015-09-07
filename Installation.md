@@ -15,6 +15,8 @@ The name of the database instance is:
 * Global Database Name: _crucibleadldb_
 * SID: _crucibleadld_
 
+[[images/OracleDBCACreationDbId01.png]]
+
 Guideline for [Oracle](https://confluence.atlassian.com/display/CRUCIBLE/Migrating+to+Oracle).
 
 ####Microsoft SQL
