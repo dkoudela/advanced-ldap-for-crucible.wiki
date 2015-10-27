@@ -1,5 +1,5 @@
 ## Database creation
-Advanced Ldap For Crucible plugin requires database for persistent data.
+Advanced Ldap For Crucible plugin requires a database for its persistent data.
 It can use the same database instance as the Crucible service or it can use its own instance.
 
 If a database instance with a name _crucibleadldb_ is detected, it is automatically selected.
