@@ -1,8 +1,17 @@
 ## Database creation
-Advanced Ldap For Crucible plugin needs its own database for persistent data.
+Advanced Ldap For Crucible plugin requires database for persistent data.
+It can use the same database instance as the Crucible service or it can use its own instance.
 
-**The database instance has to be created before the plugin installation.**
+If a database instance with a name _crucibleadldb_ is detected, it is automatically selected.
 
+If there is no such database instance, the Crucible database instance is used.
+
+Additionally, the connection to the database instance can be changed via _Database_ link from left admin menu bar:
+
+[[images/ConfigurationLink02.png]]
+
+
+### Creation of a separate Database instance (Optional)
 It can be created in the same way as the Crucible database.
 The name of the database instance is _crucibleadldb_
 
