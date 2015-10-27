@@ -47,6 +47,23 @@ SQL commands for MySQL database:
     GRANT ALL PRIVILEGES ON crucibleadldb.* TO '<USERNAME>'@'localhost';
     FLUSH PRIVILEGES;
 
+
+### Database connection change (Optional)
+If you are not satisfied with the default database or you would like to return back to the defaults, you can do it via _Database_ tab:
+
+[[images/DatabaseView01.png]]
+
+If you click on the _Remove_ button, it will return to to default database settings, where the _crucibleadldb_ database instance is detected and automatically selected when found.
+
+If you click on the _Edit_ button, it will lead you the edit page:
+
+[[images/DatabaseEdit02.png]]
+
+Now, you can specify _Database name_, _User Name_ and _Password_. Clicking on the _Test_ button verifies the configuration and enables the _Save_ button.
+Afer that you can save the configuration.
+
+_Cancel_ link will redirect you to the previous page without a change.
+
 ## Plugin Installation
 * From your Crucible Admin menu click on _Find New Add-ons_
 * Search for _Advanced Ldap For Crucible_
