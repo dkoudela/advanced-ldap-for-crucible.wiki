@@ -15,8 +15,6 @@ Additionally, the connection to the database instance can be changed via _Databa
 It can be created in the same way as the Crucible database.
 The name of the database instance is _crucibleadldb_
 
-POSTGRESQL and MySQL database instances are created automatically, if the Crucible DB user has permissions for the database creation.
-
 ####Oracle
 Oracle database instance has to be created by a Database administrator in the same way as the Crucible database instance.
 
@@ -60,7 +58,7 @@ If you click on the _Edit_ button, it will lead you the edit page:
 [[images/DatabaseEdit02.png]]
 
 Now, you can specify _Database name_, _User Name_ and _Password_. Clicking on the _Test_ button verifies the configuration and enables the _Save_ button.
-Afer that you can save the configuration.
+After that you can save the configuration.
 
 _Cancel_ link will redirect you to the previous page without a change.
 
