@@ -33,7 +33,7 @@ Enable Nested Groups | If true, groups can contain other groups. Enabling this o
 
 Example:
 
-[[images/ConfigurationEdit02.png]]
+[[images/ConfigurationEdit03.png]]
 
 Click on _Apply_ to save the configuration
 
