@@ -10,6 +10,8 @@ Such functionality is required in corporate environments to reduce manual admini
 * Can assign LDAP users to the synchronized groups.
 * Can synchronize LDAP users of the filtered groups.
 * All LDAP requests are paged LDAP requests based on Simple Paged Results (`RFC 2696 - IETF`).
+* Can synchronize Nested LDAP groups
+* Supports LDAP over SSL
 
 ## Restrictions and Limitations
 ### General restrictions
