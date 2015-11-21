@@ -28,6 +28,7 @@ Group Filter | The LDAP search for locating groups, e.g. `(&(objectCategory=grou
 GID attribute | The name of the group attribute in objects matching the group filter.
 Group display name attribute | The name of an attribute giving the group's preferred name for displaying
 Group user names attribute | The name of an attribute giving the group's user member. As a group can have multiple user members, this is multivalued attribute.
+Enable Nested Groups | If true, groups can contain other groups. Enabling this option may degrade performance.
 
 
 Example:
