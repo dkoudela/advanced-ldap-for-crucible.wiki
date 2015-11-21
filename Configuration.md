@@ -6,7 +6,7 @@ Follow the setup according to the guideline [LDAP Authentication](https://conflu
 ## Advanced Ldap Plugin
 From admin menu left bar, click on _Configuration_ :
 
-[[images/ConfigurationLink.png]]
+[[images/ConfigurationLink02.png]]
 
 You will see an empty configuration page.
 Insert appropriate values:
