@@ -20,3 +20,6 @@ Such functionality is required in corporate environments to reduce manual admini
 ### At the current plugin revision
 * Users are only added to the groups; no user is removed from the group
 * The plugin has to be used together with the Crucible built-in LDAP Authentication feature (used for user authentication)
+
+## Release Notes
+Release notes are described on the project [release page](https://github.com/dkoudela/advanced-ldap-for-crucible/releases)
