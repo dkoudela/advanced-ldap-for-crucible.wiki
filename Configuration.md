@@ -67,4 +67,8 @@ By default all groups have access to the repositories. The repository settings s
 
 If you have changed your default repository settings or if you do not use the defaults, verify you have set the appropriate groups permissions to the appropriate repositories:
 
+The default settings:
+[[images/Permissions04.png]]
+
+The particular repository settings:
 [[images/Permissions03.png]]
