@@ -61,3 +61,10 @@ At this point, you should modify or create a permission schema with expected per
 Since the users of the groups are automatically synchronized, the newcomers get the expected permissions based on the LDAP group assignment.
 
 ### FishEye Permissions
+By default all groups have access to the repositories. The repository settings should look like:
+
+[[images/Permissions02.png]]
+
+If you have changed your default repository settings, verify you have set the appropriate groups permissions to the appropriate repositories:
+
+[[images/Permissions03.png]]
