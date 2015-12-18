@@ -54,6 +54,10 @@ The groups should contain the related LDAP users.
 
 At this point, you should modify or create a permission schema with expected permissions and add there the appropriate groups.
 
+### Crucible Permissions
+
 [[images/Permissions01.png]]
 
 Since the users of the groups are automatically synchronized, the newcomers get the expected permissions based on the LDAP group assignment.
+
+### FishEye Permissions
