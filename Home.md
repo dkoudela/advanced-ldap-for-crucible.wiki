@@ -4,5 +4,6 @@
 * [User Documentation](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/User-Documentation)
 * [Unit Test Code Coverage](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/Unit-Test-Code-Coverage)
 * [Model](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/Model)
+* [Continuous Integration](https://github.com/dkoudela/advanced-ldap-for-crucible/wiki/Continuous-Integration)
 
 
