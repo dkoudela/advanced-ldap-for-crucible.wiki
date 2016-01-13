@@ -1,0 +1,6 @@
+To prevent integration problems and detect code defects early, Advanced Ldap for Crucible plugin is continuously built by Travis Continuous Integration system.
+
+**[Travis Continuous Integration system](https://travis-ci.org/dkoudela/advanced-ldap-for-crucible/builds)** builds every commit submitted to the repository.
+
+
+If the build, is successful, the related commit is marked by a label _ci-build-\<branch\>-\<date\>#\<build number\>_.
