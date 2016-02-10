@@ -9,3 +9,6 @@ If the build, is successful, the related commit is marked by a label:
 
 # Continuous Upload
 Once the plugin is successfully built, the created artifacts are uploaded to the [repository](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/target/snapshot/)
+
+The [repository](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/target/snapshot/) contains directories created per each successfully build:
+> _CiBuild\<build number\>\<branch\>_.
