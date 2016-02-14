@@ -12,6 +12,7 @@ Such functionality is required in corporate environments to reduce manual admini
 * All LDAP requests are paged LDAP requests based on Simple Paged Results (`RFC 2696 - IETF`).
 * Can synchronize Nested LDAP groups
 * Supports LDAP over SSL
+* Log level controlled by UI
 
 ## Restrictions and Limitations
 ### General restrictions
