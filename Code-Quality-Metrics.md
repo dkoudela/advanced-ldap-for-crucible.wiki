@@ -1,0 +1,1 @@
+* [Release 1.6](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/metrics/v1.6/JArchitectReport.html)
