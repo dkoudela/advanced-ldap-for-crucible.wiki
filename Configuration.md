@@ -35,7 +35,7 @@ Removing Users from Groups | If true, group memberships of removed LDAP users wi
 
 Example:
 
-[[images/ConfigurationEdit04.png]]
+[[images/ConfigurationEdit05.png]]
 
 Click on _Apply_ to save the configuration
 
