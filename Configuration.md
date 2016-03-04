@@ -30,7 +30,7 @@ Group display name attribute | The name of an attribute giving the group's prefe
 Group user names attribute | The name of an attribute giving the group's user member. As a group can have multiple user members, this is multivalued attribute.
 Enable Nested Groups | If true, groups can contain other groups. Enabling this option may degrade performance. Before enabling nested groups, please make sure that your directory server supports nested groups.
 Log Level | Defines [Severity level](https://en.wikipedia.org/wiki/Java_logging_framework#Severity_level) of the plugin's logging framework. The selected level influences amount of log messages written to the log file. Default level is INFO.
-Removing Users from Groups | If true, group memberships of removed LDAP users will be removed from Crucible. 
+Removing Users from Groups | If true, group memberships of removed LDAP users will be removed. 
 
 
 Example:
