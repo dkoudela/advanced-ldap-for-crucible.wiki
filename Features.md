@@ -13,6 +13,7 @@ Such functionality is required in corporate environments to reduce manual admini
 * Can synchronize Nested LDAP groups
 * Supports LDAP over SSL
 * Log level controlled by UI
+* Removing group memberships of removed LDAP users from Crucible
 
 ## Restrictions and Limitations
 ### General restrictions
@@ -21,7 +22,6 @@ Such functionality is required in corporate environments to reduce manual admini
 * LDAP group names must be normalized to be excepted by Crucible (Group name can only contain alphanumeric, underscore, at ('@'), dot, dash or backslash)
 
 ### At the current plugin revision
-* Users are only added to the groups; no user is removed from the group
 * The plugin has to be used together with the Crucible built-in LDAP Authentication feature (used for user authentication)
 
 ## Release Notes
