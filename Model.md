@@ -4,3 +4,4 @@
 * [Release 1.3](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/model/v1.3/)
 * [Release 1.4](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/model/v1.4/)
 * [Release 1.5](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/model/v1.5/)
+* [Release 1.6](http://www.davidkoudela.cz/github/AdvancedLdapForCrucible/model/v1.6/)
